@@ -25,7 +25,7 @@ jobs:
         id: buildx
         with:
           buildkitd-config: .github/buildkitd.toml
-          version: v0.29.0
+          version: v0.39.1
         uses: docker/setup-buildx-action@v4
 
       - name: Getting image tag
