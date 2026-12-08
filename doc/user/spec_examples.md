@@ -14,7 +14,7 @@ This will use the default version chosen by the etcd-operator.
 ```yaml
 spec:
   size: 3
-  version: "v3.4.37"
+  version: "v3.7.4"
 ```
 
 ## Three member cluster with node selector and anti-affinity across nodes
